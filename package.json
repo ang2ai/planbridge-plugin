@@ -1,0 +1,18 @@
+{
+  "name": "planbridge-babel-plugin",
+  "version": "1.0.0",
+  "description": "JSX 빌드 시 data-pb-id 자동 주입 Babel 플러그인",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": ["babel", "plugin", "planbridge", "jsx"],
+  "license": "MIT",
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "@babel/generator": "^7.24.0",
+    "@babel/plugin-transform-react-jsx": "^7.24.0"
+  }
+}
